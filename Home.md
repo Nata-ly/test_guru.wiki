@@ -1,4 +1,4 @@
 # ER-диаграмма проекта TestGuru
 
-![sh](https://user-images.githubusercontent.com/88438262/174392451-44fadcbe-6293-478e-8a46-19f66d1c9a7f.svg)
+![sh](https://user-images.githubusercontent.com/88438262/174393618-bda6de5e-0fe3-42d3-9b5a-6581e851cca8.svg)
 
